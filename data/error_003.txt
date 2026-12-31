@@ -1,0 +1,6 @@
+Incident ID: INC-003
+Pipeline: orders_load
+Error: Database connection timed out.
+Cause: The database was busy.
+Fix: Rerun the job after some time.
+Prevention: Add automatic retries.

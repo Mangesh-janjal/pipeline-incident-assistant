@@ -1,0 +1,6 @@
+Incident ID: INC-005
+Pipeline: payments_load
+Error: Invalid date format.
+Cause: The source changed the date format.
+Fix: Update the date conversion rule.
+Prevention: Validate dates before loading.

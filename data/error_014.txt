@@ -1,0 +1,6 @@
+Incident ID: INC-014
+Pipeline: cdc_load
+Error: Deleted rows still appear in the target.
+Cause: Delete events were ignored.
+Fix: Apply deletes in the merge.
+Prevention: Reconcile source and target.

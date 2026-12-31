@@ -1,0 +1,6 @@
+Incident ID: INC-013
+Pipeline: airflow_daily
+Error: Task did not start on schedule.
+Cause: The DAG was paused.
+Fix: Enable the DAG and rerun.
+Prevention: Alert on missed runs.

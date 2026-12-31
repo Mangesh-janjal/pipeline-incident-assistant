@@ -1,0 +1,6 @@
+Incident ID: INC-007
+Pipeline: customer_sync
+Error: Null values in a mandatory column.
+Cause: The source sent blank emails.
+Fix: Filter and report the blank rows.
+Prevention: Add a not-null check.

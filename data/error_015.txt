@@ -1,0 +1,6 @@
+Incident ID: INC-015
+Pipeline: archive_job
+Error: Disk has no free space.
+Cause: Old temporary files piled up.
+Fix: Remove unneeded files and rerun.
+Prevention: Set a cleanup policy.

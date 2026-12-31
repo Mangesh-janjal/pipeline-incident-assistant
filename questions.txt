@@ -1,0 +1,20 @@
+INC-015|no space
+INC-013|nothing ran this morning
+INC-002|custmer showing double
+INC-006|my sales numbers look wrong
+INC-014|removed orders are still on the dashboard
+INC-001|A renamed column
+INC-002|Repeated customers
+INC-003|Database too slow to respond
+INC-004|File did not arrive
+INC-005|Wrong date format
+INC-006|Report totals do not match
+INC-007|Empty values
+INC-008|Spark memory problem
+INC-009|Too many API calls
+INC-010|No access to a table
+INC-011|Old access key
+INC-012|vdbt test failure
+INC-013|Job did not start
+INC-014|Deleted records still visible
+INC-015|Storage is full

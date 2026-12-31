@@ -1,0 +1,6 @@
+Incident ID: INC-001
+Pipeline: daily_sales_load
+Error: Column "customer_id" not found in source file.
+Cause: The source team renamed the column to "cust_id".
+Fix: Update the column mapping and rerun the pipeline.
+Prevention: Check column names before loading data.

@@ -1,0 +1,6 @@
+Incident ID: INC-010
+Pipeline: warehouse_load
+Error: Permission denied on target table.
+Cause: The role lost write access.
+Fix: Restore the required permission.
+Prevention: Review access after changes.

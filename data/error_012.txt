@@ -1,0 +1,6 @@
+Incident ID: INC-012
+Pipeline: dbt_build
+Error: dbt uniqueness test failed.
+Cause: A model produced repeated keys.
+Fix: Fix the model logic.
+Prevention: Run tests before release.

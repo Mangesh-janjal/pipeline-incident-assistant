@@ -1,0 +1,6 @@
+Incident ID: INC-009
+Pipeline: api_ingest
+Error: API returned error 429.
+Cause: Too many requests were sent.
+Fix: Wait and retry the calls.
+Prevention: Add rate limiting.

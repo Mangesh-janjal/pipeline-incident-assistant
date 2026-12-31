@@ -1,0 +1,6 @@
+Incident ID: INC-006
+Pipeline: sales_report
+Error: Report totals do not match the source.
+Cause: A join created extra rows.
+Fix: Correct the join keys.
+Prevention: Compare row counts after joins.

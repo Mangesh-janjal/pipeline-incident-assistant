@@ -1,0 +1,6 @@
+Incident ID: INC-008
+Pipeline: spark_transform
+Error: Out of memory error in Spark.
+Cause: One key had too much data.
+Fix: Repartition and handle skew.
+Prevention: Monitor partition sizes.

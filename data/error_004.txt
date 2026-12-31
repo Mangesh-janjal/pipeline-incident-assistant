@@ -1,0 +1,6 @@
+Incident ID: INC-004
+Pipeline: inventory_load
+Error: Source file not found.
+Cause: The file arrived late.
+Fix: Rerun after the file arrives.
+Prevention: Check for the file before starting.

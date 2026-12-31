@@ -1,0 +1,6 @@
+Incident ID: INC-011
+Pipeline: s3_ingest
+Error: Access key expired.
+Cause: The credential was not rotated.
+Fix: Update the stored secret.
+Prevention: Use temporary role credentials.

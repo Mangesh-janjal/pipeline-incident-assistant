@@ -1,0 +1,6 @@
+Incident ID: INC-002
+Pipeline: customer_load
+Error: Duplicate customer records found.
+Cause: The job ran twice.
+Fix: Remove duplicates using customer_id.
+Prevention: Use MERGE instead of plain inserts.

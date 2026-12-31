@@ -43,7 +43,3 @@ Small synthetic dataset and test set. No automation yet.
 
 ## Next steps
 Airflow automation and a larger test set.
-'@ | Set-Content README.md -Encoding ascii
-git add README.md
-git commit -m "Fix README formatting"
-git push
